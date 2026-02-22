@@ -1,4 +1,8 @@
 # my_bash
+Install your desired font from nrd-fonts web site then apply these commands:
+mkdir -p ~/.local/share/fonts/fira_code
+mv ~/Downloads/FiraCode*.ttf ~/.local/share/fonts/fira_code/
+fc-cache -fv
 
 1. Install the latest Starship version on your machine:
 
