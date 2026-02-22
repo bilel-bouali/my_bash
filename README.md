@@ -1,35 +1,42 @@
 # my_bash
 
-1-install latest starship version in your machine using this command
-sudo curl -sS https://starship.rs/install.sh | sh
+1. Install the latest Starship version on your machine:
 
-2-create ~/.config/starship/starship.toml and add this contenent to it:
+   sudo curl -sS https://starship.rs/install.sh | sh
 
-add_newline = false
+2. Create the Starship configuration file at this path:
 
-format = "$directory$git_branch$git_status$character"
+   ~/.config/starship/starship.toml
 
-[character]
-success_symbol = "[>](bold #00aa00)"
-error_symbol = "[>](bold #00aa00)"
+   Add the following content to the created file:
 
-[directory]
-truncation_length = 0
-truncate_to_repo = false
-style = "bold #00aa00"
-format = "[ $path ]($style)"
+   add_newline = false
 
-[git_branch]
-symbol = " "
-style = "bold #00aa00"
+   format = "$directory$git_branch$git_status$character"
 
-[python]
-disabled = true
+   [character]
+   success_symbol = "[>](bold #00aa00)"
+   error_symbol   = "[>](bold #00aa00)"
 
-3-In your ~/.bashrc, add these two lines at the end of the file
+   [directory]
+   truncation_length = 0
+   truncate_to_repo  = false
+   style             = "bold #00aa00"
+   format            = " $path "
 
-export STARSHIP_CONFIG="$HOME/.config/starship/starship.toml"
-eval "$(starship init bash)"
+   [git_branch]
+   symbol = " "
+   style  = "bold #00aa00"
 
-4- source the .bashrc file
-source ~/.bashrc
+   [python]
+   disabled = true
+
+3. Update your ~/.bashrc file by adding these lines at the end:
+
+   export STARSHIP_CONFIG="$HOME/.config/starship/starship.toml"
+   eval "$(starship init bash)"
+
+4. Apply the changes by running:
+
+   source ~/.bashrc
+
