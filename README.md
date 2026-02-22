@@ -1,6 +1,6 @@
 # my_bash
 
-1-install latest starship in your machine using this command
+1-install latest starship version in your machine using this command
 sudo curl -sS https://starship.rs/install.sh | sh
 
 2-create ~/.config/starship/starship.toml and add this contenent to it:
