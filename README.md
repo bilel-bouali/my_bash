@@ -35,12 +35,12 @@ fc-cache -fv
    disabled = true
 
 
-3. Update your ~/.bashrc file by adding these lines at the end:
+4. Update your ~/.bashrc file by adding these lines at the end:
 
    export STARSHIP_CONFIG="$HOME/.config/starship/starship.toml"
    eval "$(starship init bash)"
 
-4. Apply the changes by running:
+5. Apply the changes by running:
 
    source ~/.bashrc
 
