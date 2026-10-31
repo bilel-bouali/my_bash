@@ -16,24 +16,24 @@ fc-cache -fv
 
    add_newline = false
 
-   format = "$directory$git_branch$git_status$character"
-
+   format = "$directory$git_branch$git_status\n$character"
+   
    [character]
    success_symbol = "[>](bold #00aa00)"
-   error_symbol   = "[>](bold #00aa00)"
-
+   error_symbol = "[>](bold #00aa00)"
+   
    [directory]
    truncation_length = 0
-   truncate_to_repo  = false
-   style             = "bold #00aa00"
-   format            = " $path "
-
+   truncate_to_repo = false
+   format = " [$path](bold #00aa00) "
+   
    [git_branch]
    symbol = " "
-   style  = "bold #00aa00"
-
+   style = "bold #00aa00"
+   
    [python]
    disabled = true
+
 
 3. Update your ~/.bashrc file by adding these lines at the end:
 
